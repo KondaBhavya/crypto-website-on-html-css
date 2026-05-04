@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cryptous</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #1a0033;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #ff4d6d;
+}
+
+.btn {
+    border: 1px solid #ff4d6d;
+    padding: 8px 18px;
+    border-radius: 20px;
+    color: #ff4d6d;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px;
+    position: relative;
+}
+
+/* CENTER TEXT PERFECTLY */
+.hero-text {
+    max-width: 500px;
+    text-align: center;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+/* CENTER BUTTON */
+.hero-text button {
+    display: block;
+    margin: 0 auto;
+    background: #ff4d6d;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    color: white;
+    cursor: pointer;
+}
+
+/* IMAGE */
+.hero img {
+    width: 350px;
+}
+
+/* BOUNCE DOT */
+.scroll-indicator {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.dot {
+    width: 18px;
+    height: 18px;
+    border: 2px solid white;
+    border-radius: 50%;
+    animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-50px); }
+    100% { transform: translateY(0); }
+}
+
+/* TABLE */
+#prices {
+    padding: 60px;
+    text-align: center;
+}
+
+.table-box {
+    background: #2a0055;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #3b0070;
+    padding: 15px;
+    font-size: 13px;
+}
+
+td {
+    padding: 15px;
+    font-size: 13px;
+    border-bottom: 1px solid #4b0082;
+}
+
+.green { color: #00ff88; }
+.red { color: #ff4d6d; }
+
+/* FEATURES */
+#features {
+    background: #eee;
+    color: black;
+    padding: 70px;
+    text-align: center;
+}
+
+.feature-box {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 250px;
+    font-size:14px;
+}
+
+/* DOWNLOAD */
+#download {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    margin:30px 40px;
+}
+.phone-pic{
+    text-align:center;
+    margin:auto;
+
+}
+#download img {
+    width: 300px;
+}
+
+/* BLOG */
+#blog {
+    background: #eee;
+    color: black;
+    padding: 70px;
+    text-align: center;
+}
+
+.blog-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.blog-card {
+    width: 300px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    font-size: 18px;
+    text-align: left;
+    padding :20px;
+}
+
+
+.blog-card img {
+    width: 100%;
+}
+
+
+
+/* SUBSCRIBE */
+.subscribe {
+    text-align: center;
+    padding: 60px;
+}
+
+.subscribe input {
+    padding: 10px;
+    width: 250px;
+    border-radius: 20px;
+    border: none;
+}
+
+.subscribe button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    background: #ff4d6d;
+    border: none;
+    color: white;
+}
+
+    /* FOOTER */
+footer{
+  background:#12002a;
+  color:#fff;
+  display:flex;
+  justify-content:space-around;
+  padding:40px;
+}
+    
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAV -->
+<div class="navbar">
+    <h2>Cryptous</h2>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#">Company</a>
+        <a href="#">About</a>
+        <a href="#">Pricing</a>
+        <a href="#">Team</a>
+        <a href="#">contact</a>
+        <a href="#">Blog</a>
+    </div>
+
+    <a href="#" class="btn">Trade Now</a>
+</div>
+
+<!-- HERO -->
+<section id="home" class="hero">
+
+    <div class="hero-text">
+        <h1>Make better business<br>with Cryptocurrency</h1>
+        <p>We offer users a fully operational long-term rental platform. It leverages blockchain technology.</p>
+        <button>Get Whitelisted</button>
+    </div>
+
+    <!-- COIN IMAGE -->
+    <img src="image1.png">
+
+    <div class="scroll-indicator">
+        <div class="dot"></div>
+    </div>
+
+</section>
+
+<!-- TABLE -->
+<section id="prices">
+    <h2>Today's Cryptocurrency Prices</h2>
+
+    <div class="table-box">
+        <table>
+            <tr>
+                <th>#</th>
+                <th>Name</th>
+                <th>Price</th>
+                <th>24H %</th>
+                <th>7D %</th>
+                <th>Market Cap</th>
+                <th>Volume (24H)</th>
+                <th>Last 7 days</th>
+            </tr>
+
+            <tr>
+                <td>1</td><td>Bitcoin BTC</td><td>$56,206.61</td>
+                <td class="green">▲ 0.92%</td>
+                <td class="green">▲ 15.86%</td>
+                <td>$1,046,899,935,348</td><td>$653,452 BTC</td><td>📈</td>
+            </tr>
+
+            <tr>
+                <td>2</td><td>Ethereum ETH</td><td>$3,506.21</td>
+                <td class="red">▼ 0.45%</td>
+                <td class="green">▲ 8.12%</td>
+                <td>$402,899,935,348</td><td>$213,452 ETH</td><td>📈</td>
+            </tr>
+
+            <tr>
+                <td>3</td><td>Cardano ADA</td><td>$2.15</td>
+                <td class="red">▼ 1.12%</td>
+                <td class="red">▼ 4.86%</td>
+                <td>$68,899,935,348</td><td>$53,452 ADA</td><td>📉</td>
+            </tr>
+
+            <tr>
+                <td>4</td><td>Tether USDT</td><td>$1.00</td>
+                <td class="green">▲ 0.01%</td>
+                <td class="green">▲ 0.05%</td>
+                <td>$89,899,935,348</td><td>$23,452 USDT</td><td>📊</td>
+            </tr>
+
+            <tr>
+                <td>5</td><td>Avalanche AVAX</td><td>$35.20</td>
+                <td class="red">▼ 0.92%</td>
+                <td class="green">▲ 3.21%</td>
+                <td>$25,899,935,348</td><td>$12,452 AVAXk</td><td>📈</td>
+            </tr>
+
+            <tr>
+                <td>6</td><td>Algorand ALGO</td><td>$1.02</td>
+                <td class="green">▲  2.14%</td>
+                <td class="red">▼  0.56%</td>
+                <td>$6,899,935,348</td><td>$9,452 ALGO</td><td>📈</td>
+            </tr>
+        </table>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+    <h2>The most trusted cryptocurrency platform</h2>
+
+    <div class="feature-box">
+        
+        <div class="card">
+            <img src="bitcoin 2.jpeg"><br><br>
+            Ease of Trading<br><br><br>
+        <p><pre>intuitive interface
+    instant deposit options
+cash out directly to your bank 
+account</pre></p></div>
+        <div class="card">
+            <img src ="bitcoin 3.jpeg" ><br><br>
+            Institutional-grade Security<br><br><br>
+<p><pre>98% of assets stored safely  offline
+Highly encrypted personal data
+whitelisting and confirmations</pre></p>
+        </div>
+        <div class="card"> 
+            <img src="bitcoin 4.jpeg" ><br><br>
+            Proven Reliability<br><br><br>
+        <p><pre>Exchanging bitcoin since 2011
+    industry-leading uptime
+    24/7 dedicated support </pre></p>
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- DOWNLOAD -->
+<section id="download">
+    <div class="phone-pic">
+        <h2>Try the future, today.<br><br>   Download Crypto</h2><br><br>
+        <p>Stay connected to the market with our mobile app.Featuring advanced order types and  analytical tools for<br>
+         experienced traders,as well as a simple buy & sell interface for those just getting started</p><br>
+        <img src="app store.jpeg">
+         
+         <img src="google play.jpeg">
+    </div>
+
+    <img src="phone image.png">
+</section>
+
+<!-- BLOG -->
+<section id="blog">
+    <h2>Learn to thrive</h2><br><br>
+
+    <div class="blog-cards">
+        <div class="blog-card"><img src="df28208ec8e34ac6b636174182a42614.jpg" width="50px" height="140px">
+        <h4 style="text-align: center;">New Leveraged Paris Added</h4><br>
+    <p>We urge everyone adopt good
+       Cybersecurity habits, and use  unique 
+       passwords...
+        </p><br>
+        <p style=" font-size: 13px;color: #6f6868;">By: Jennia Peris | 15/07/2021 | 5 Min read</p>
+        </div>
+        <div class="blog-card"><img src="WhatsApp Image 2026-05-04 at 3.35.58 PM.jpeg" height="140px">
+        <h4>Understanding Bitcoin</h4><br>
+        <p> Learn how Bitcoin works and Why it's 
+            reshaping the financial  industry... </p><br>
+        <p style=" font-size: 13px;color: #6f6868;">By: John Smith | 12/07/2021 | 7 Min read</p>
+    </div>
+        <div class="blog-card"><img src="bitcoin1.jpg" height="140px">
+        <h4>Future of  Crypto</h4><br>
+        <p> Experts  discuss the potential of 
+            block chain and  cyrptocurrency for
+            global trade... </p><br>
+        <p style=" font-size: 13px;color: #6f6868;">By: sarah Lee | 10/07/2021 | 6 Min read</p></div>
+    </div>
+</section>
+
+<!-- SUBSCRIBE -->
+<div class="subscribe">
+    <h2>Never miss a drop</h2><br>
+    <p>subscribe for the latest news,drops & collectibles</p><br>
+    <input type="text" placeholder="Enter email">
+    <button>Subscribe</button>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div><h4>Company</h4><br><p>About Us</p><br><p>Terms of Use</p><br><p>Privacy Policy</p><br><p>Disclaimer</p></div>
+  <div><h4>Business</h4><br><p>Prime</p><br><p>Custody</p><br><p>Asset Hub</p><br><p>Commerce</p></div>
+  <div><h4>Exchange</h4><br><p>Exchange Home</p><br><p>Margin Trading</p><br><p>Derivatives Trading</p><br><p>Trading Arena</p></div>
+  <div><h4>Blockchain</h4><br><p>Chain Explorer</p><br><p>The Syndicate</p><br><p>Security</p><br><p>Cryptous Credit</p></div>
+  <div><h4>Resources</h4><br><p>Prices</p><br><p>Site Widgets</p><br><p>Tax</p><br><p>Blog</p></div>
+</footer>
+
+</body>
+</html>
